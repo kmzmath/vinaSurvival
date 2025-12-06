@@ -1,0 +1,50 @@
+Vamos fazer uma revisão então:
+
+Gostaria de fazer um jogo totalmente inspirado em Vampire Survivals, com o personagem, inimigos e power ups do meu jeito. Em HTML/JS.
+O jogo deve ocupar o espaço inteiro da tela.
+
+
+Temos 3 sprites de movimento:
+vinas_left.png = andando para a esquerda
+vinas_right.png = andando pra direita
+vinas_idle.png = parado, ou andando pra cima/baixo
+Qualquer movimento que envolva esquerda ou direita deve mostrar um dos outros frames, por exemplo esquerda+cima = vinas_left
+
+Sempre que o personagem toma dano ele muda o sprite para "vinas_damaged.png" e toca o audio "vinas_damaged.mp3"
+
+Sempre que o jogador upa de nivel, abre-se uma tela com 3 opções de melhoria (imagem) e um texto embaixo explicando o que cada uma faz.
+As opções de melhoria do jogador são relacionadas a:
+- Vida Máxima
+- Cura
+- Velocidade de movimento
+- Velocidade do disparo (para chegar no alvo)
+- Velocidade de ataque
+- Dano do disparo
+- Quantidade dos disparos (disports em algos diferentes, não seguem o mesmo alvo)
+- Tamanho do jogador
+- Benção do 4lan (raio de gravidade de coleta de xp)
+Gostaria de separar os buffs por tipo Os buffs podem ser "bençãos", que são os buffs relacionados ao personagem: Vida máxima, Cura, Movimento, Tamanho E buffs de "Armamento", que são relacionados a arma/dano do personagem: Velocidade do projetil, Fire Rate, Dano, projeteis Essa diferenciação é importante pois além do buff sorteado sempre que o personagem upa de nível, também gostaria que spawnasseno mapa caixas de melhorias, que podem ser caixa de armamento ou caixa de benção (se for de armamento, só oferece melhorias de armamento, se for de benção, só oferece melhorias de benção). As caixas devem spawnar aleatoriamente pelo mapa de tempos em tempos. A primeira caixa spawna sempre aos 2 minutos, as demais podem spawnar entre 2-3 minutos da caixa anterior. É aleatório se vai vir uma caixa de benção ou caixa de armamento. O icone das caixas são: Armamento = caixa_armamento.png Benção = caixa_bençao.png
+as caixas são temporárias, o jogador tem um tempo de 8 segundos para coletar cada uma delas. Deve haver uma barrinha amarela mostrando o tempo restante embaixo delas.
+
+A dificuldade do jogo é que conforme o tempo vai passando vão nascendo inimigos mais fortes (de niveis maiores), e em maiores quantidades.
+A quantidade de inimigos na tela começa baixa e vai aumentando com o tempo. 
+Do início até o minuto 1 só nascem inimigos nivel 1 do minuto 1 até o minuto 5 nascem inimigos nivel 1 e 2 do minuto 5 até o minuto 10 nascem inimigos nivel 1 2 e 3 do minuto 10 até o mnuto 15 nascem inimigos nivel 1 2 3 e 4 do minuto 15 em diante nascem todos os niveis de inimigo
+
+Os inimigos são sempre os mesmos e com os mesmos stats, atualmente eles são:
+- Vineba: Apenas anda, velocidade média, vida baixa, tamanho médio (vineba.png), Nível 1
+- Vineba Flamejante: Velocidade alta, vida baixa, tamanho médio, ao morrer explode causando dano a quem estiver perto (seja personagem ou inimigo) (vineba_flamejante.png), Nível 2
+- Vineba Geladinha: velocidade lenta, vida alta, tamanho medio, ao morrer explode causando lentidão ao personagem somente, caso ele esteja perto (vineba_geladinha.png), Nível 2
+
+O Score do jogador é quanto tempo ele se mantém vivo
+
+O jogo tem a trilha Sonora "vinas_mix.mp3".
+No canto inferior direito o usuario pode clicar em uma engrenagem, que pausa o jogo e abre o menu de configurações, onde o usuario pode regular o volume do som e dos efeitos sonoros. O volume da trilha sonora deve ser por padrão 25% do volume.
+
+Sempre que o usuário perde e clica em recomeçar, a página é atualizada e o jogo recomeça.
+ESC abre o menu de configurações, pausando o jogo.
+
+
+Esse é nosso Código atual:
+
+
+Analisando todos os meus pedidos, e nosso Código atual, está tudo condizente? Algo está faltando ou está errado?
